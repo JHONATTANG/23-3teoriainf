@@ -1,0 +1,32 @@
+{
+  "Persona1": {
+    "Incubadora1": {
+      "Alarmas": "",
+      "Datos": {
+        "Humedad": {
+          "-NAZgDv0xB1giWDac8pL": 37
+        },
+        "Temperatura": {
+          "-NAZgE0V9fSQwl3qyNpl": 75
+        }
+      },
+      "Estado": {
+        "DayEnd": {
+          "-NAZgDMljWXETfECWGV6": 22
+        },
+        "DayStart": {
+          "-NAZgDbpUC6ng2iA_uKW": 11
+        },
+        "Incubando": {
+          "-NAZgDol-PeAe3KtEoFL": true
+        },
+        "MonthEnd": {
+          "-NAZgDTYBnwR2crG_WxL": 33
+        },
+        "MonthStart": {
+          "-NAZgDi7Zww59CfYcQ_h": 15
+        }
+      }
+    }
+  }
+}

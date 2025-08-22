@@ -1,0 +1,52 @@
+
+@font-face {
+    font-family: PTSans;
+    src: url(./PTSans-Regular.ttf);
+}
+
+.body{
+    font-family: PTSans;
+    height: 1080;
+    width: auto;
+    background-color: rgb(182, 182, 182)
+}
+
+.navbar_class{
+    height: 6rem;
+}
+
+.info_tab{
+    background-color:rgb(51, 0, 0);
+}
+
+.ltP1_info{
+    color:white;
+    font: PTSans;
+    font-weight: bold;
+}
+
+.ltP2_info{
+    color:white;
+    font: PTSans;
+}
+
+.ltP1_navbar{
+    color:black;
+    font: PTSans;
+    font-weight: bold;
+    text-align: center;
+}
+
+.letterP1{
+    color:black;
+    font: PTSans;
+    text-align: center;
+}
+
+.cardcolor{
+    background-color: cadetblue;
+}
+
+.cardcolor2{
+    background-color:greenyellow;
+}
